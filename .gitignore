@@ -1,0 +1,11 @@
+# Build output
+gamemodes/
+*.amx
+
+# Toolchain & dependency lokal (ambil ulang lewat sampctl / lihat README)
+tools/
+includes/
+
+# OS / editor
+.DS_Store
+*.log

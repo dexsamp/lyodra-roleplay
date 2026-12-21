@@ -1,0 +1,17 @@
+{
+  "user": "lyodra",
+  "repo": "lyodra-roleplay",
+  "entry": "gamemode.pwn",
+  "output": "gamemodes/lyodra.amx",
+  "dependencies": [
+    "pawn-lang/samp-stdlib",
+    "Southclaws/zcmd",
+    "maddinat0r/sscanf",
+    "pBlueG/SA-MP-MySQL"
+  ],
+  "runtime": {
+    "mode": "server",
+    "version": "0.3.7",
+    "plugins": ["sscanf.so", "mysql.so"]
+  }
+}
